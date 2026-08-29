@@ -3,7 +3,7 @@ A personal setup that routes Claude Code through OpenRouter to run on Llama 3.3 
 
 What this does
 Connects Claude Code (Anthropic's coding CLI) to Llama 3.3 70B through OpenRouter instead of Anthropic's own API
-Loads automatically on every new terminal session via a PowerShell profile script, so the assistant is available without any manual setup each time
+Loads automatically on every new terminal session via a PowerShell profile script, so the assistant is available without any manual setup each time.
 Used as a daily tool for coding help, debugging, and learning while working through CS50x and other personal projects
 Why I built this
 
