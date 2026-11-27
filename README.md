@@ -1,6 +1,6 @@
 # AI Coding Assistant Setup
 
-My own configuration that connects Claude Code to Nemotron 3 Super through OpenRouter, set up in my development environment using a custom PowerShell profile.
+A configuration that connects Claude Code to Nemotron 3 Super through OpenRouter, set up in my development environment using a custom PowerShell profile.
 
 ## What this does
 
@@ -22,3 +22,6 @@ I wanted to learn firsthand how modern AI coding tools fit together instead of t
 ## Notes
 
 I made this as a personal learning project, and it isn't meant for production use. API keys, tokens, and other private settings are deliberately left out of this repo.
+
+
+Set up with help from online tutorials.
